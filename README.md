@@ -1,8 +1,10 @@
 # WhisperASR Live Translate
 
-A small macOS companion app for WhisperASR that watches the live recording window, OCRs visible transcript text, prints English lines as-is, and translates newly visible Chinese lines to English using an OpenAI-compatible Chat Completions API.
+A small macOS companion app for [WhisperASR](https://github.com/plateaukao/whisperASR) that watches the live recording window, OCRs visible transcript text, prints English lines as-is, and translates newly visible Chinese lines to English using an OpenAI-compatible Chat Completions API.
 
 This is a workaround for cases where WhisperASR translation works from recorded history but not reliably in the currently recording session.
+
+WhisperASR is developed at [plateaukao/whisperASR](https://github.com/plateaukao/whisperASR).
 
 ## Requirements
 
