@@ -65,7 +65,7 @@ chmod +x "$MACOS_DIR/$APP_NAME"
 
 (
   cd "$DIST_DIR"
-  COPYFILE_DISABLE=1 /usr/bin/ditto -c -k --keepParent "$APP_NAME.app" "$ZIP_PATH"
+  COPYFILE_DISABLE=1 /usr/bin/ditto -c -k --norsrc --keepParent "$APP_NAME.app" "$ZIP_PATH"
 )
 
 echo "Built:"
